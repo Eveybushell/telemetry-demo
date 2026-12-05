@@ -3,7 +3,7 @@
 ## Architecture diagram
 
 ```text
-+-------------------------------+
+                         +-------------------------------+
                          |  Client / Traffic Generator   |
                          |   (Browser, curl, Postman)    |
                          +---------------+---------------+
